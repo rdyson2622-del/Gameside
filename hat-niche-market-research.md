@@ -449,6 +449,320 @@ H-D apparel generates over $1 billion annually. The HOG (Harley Owners Group) ha
 
 ---
 
+## EXPANDED DEEP DIVES — CAR & RACING NICHES
+
+---
+
+## DEEP DIVE #4 — JDM IMPORT CAR CULTURE (Supra, NSX, Skyline, RX-7)
+### Opportunity Score: 35/50
+
+### Why JDM Is a Serious Contender
+
+JDM car culture is one of the most globally distributed automotive communities on earth. It was born on Japan's mountain roads (touge), popularized by manga (*Initial D*, *Wangan Midnight*), and then exploded worldwide via *The Fast and the Furious* franchise. The Toyota Supra MK4, Nissan Skyline GT-R (R32–R34), Honda NSX, and Mazda RX-7 are not just cars — they are cultural icons with levels of reverence usually reserved for rock stars.
+
+**Social Media Signals:**
+- `#jdm` on TikTok: **6.7M+ posts** and growing
+- `#jdmcars`, `#jdmlifestyle`, `#skyline`, `#supra` each drive millions of impressions
+- `@jdm` on Instagram: **1M+ followers**
+- YouTube channels: Donut Media (7M+ subscribers), Hoonigan, Adam LZ — routinely pull millions of views on JDM content
+- **Tokyo Drips** — dedicated JDM streetwear brand — signals commercial viability of the aesthetic
+
+**Audience Demographics:**
+- Age: **17–35** (skews younger than any other niche in this study)
+- Gender: Predominantly male (~85%), but female audience is growing (drift/stance scene)
+- Income: Mixed — entry-level fans to serious collectors (R34 GT-R now worth $100K–$200K+); hat buyer is typically the aspirational fan, not the owner
+- Geography: Global — strongest in US, UK, Australia, Southeast Asia, Japan
+
+**Psychographics:**
+- Identity = Technical passion, precision, Japanese aesthetic reverence, 90s nostalgia
+- The **R34 GT-R** is treated with almost religious devotion — ownership is the dream, merchandise is how fans participate in the culture before ownership is possible
+- Strong visual identity: Rising sun, Japanese kanji, Mt. Fuji, Hakone mountain roads, retro 90s color palettes (midnight purple, Bayside blue)
+- Gaming crossover is enormous: Gran Turismo, Need for Speed, Forza have all made these cars household names with a generation that never saw them on the street
+
+**Hat Styles They Wear:**
+- Snapback flat-bill (primary) — streetwear-influenced
+- 5-panel camp hat (secondary) — technical outdoor/automotive crossover
+- Dad hat — casual daily wear
+- **The Illest** (lifestyle JDM brand) and **Stance Nation** have popularized specific hat aesthetic: clean embroidery, Japanese script, automotive silhouettes
+
+**Price Points:** $25–$45 for most; up to $55 for premium brand or limited run
+
+**Current Competition — Etsy & Brands:**
+
+| Competitor | Product | Strength |
+|---|---|---|
+| Tokyo Drips | JDM streetwear line (shirts, hats) | Dedicated brand identity, strong Instagram |
+| The Illest | Lifestyle snapbacks with JDM culture branding | Established brand, mid-tier price |
+| Racing Roots | JDM T-shirts and hats | Active, decent Etsy presence |
+| HKS / Nismo / Mugen | Official performance brand merch | High credibility but limited lifestyle range |
+| Generic Etsy sellers | R34 silhouette snapbacks, retro JDM graphics | Volume sellers but low design quality |
+
+**White Space — Where JDM Hats Fall Short:**
+1. **Model-specific tribute hats** with *premium construction* — a Richardson 112 with a leather patch bearing a hand-drawn R34 profile or an NSX silhouette is essentially non-existent at quality level
+2. **Japanese-language designs** done authentically (not Google Translated kanji) — the community WILL call out fake Japanese aesthetics and reward authentic ones
+3. **Vintage Gran Turismo / 90s racing aesthetic** — midnight purple colorways, analog gauge dial graphics, retro sponsor-style typography
+4. **Touge culture** — mountain pass racing, *Initial D* aesthetic — a defined visual world with almost no dedicated hat brand
+5. **Manufacturer-specific collector hats** for enthusiast meets (like Tokyo Auto Salon, SEMA, Formula Drift) — event-specific limited drops
+
+**Best Design Concepts for JDM:**
+1. **"Touge Legends"** — Embroidered R34 silhouette mid-corner on a black 5-panel with Japanese kanji reading "mountain road" (*tōge* 峠). Worn at drift events and car meets.
+2. **"Bayside Blue"** — Single-color embroidery in the actual Bayside Blue color (#0057A8) on an off-white Richardson 112. The color IS the reference. No logo, no words — only people in the know understand it. Ultimate insider signal.
+3. **"Midnight Purple Motorsport"** — Corduroy dad hat in midnight purple (the rarest R34 color), tonal embroidery of "GT-R" in period-correct Nissan block letters. Museum-quality tribute piece.
+4. **"Tokyo Auto Salon '99"** — Vintage event-style typography hat referencing peak JDM era. No specific car IP, just the cultural moment. Retro design, structured snapback.
+5. **"Rising Sun Racer"** — Circular rising sun graphic (not the Imperial military flag — the motorsport version used on race cars) with a generic sports car silhouette. Broadly appealing, non-IP risk.
+
+**Sales Channels:** Etsy (discovery), own Shopify, TikTok Shop (this buyer is a native TikTok user), car meets and Formula Drift/SEMA events
+
+**Key Purchase Triggers:**
+- **Tokyo Auto Salon** (January) — the biggest JDM event globally; major content drop moment
+- **SEMA Show** (November, Las Vegas) — automotive media frenzy
+- **Formula Drift** season (May–September) — JDM-heavy competitor roster
+- New **Fast & Furious** content, Gran Turismo 8 release (anticipated), Need for Speed launches
+- Any R34 GT-R legal US import news (25-year rule — 1999 models became importable 2024)
+
+**The R34 Import Effect (2024 Opportunity):** The 1999 Nissan Skyline GT-R R34 became legally importable to the US starting in 2024 under the 25-year rule. This created enormous media coverage, auction activity, and community excitement. The R34 specifically is at peak cultural moment right now — merchandise tied to this car will perform well through at least 2027.
+
+**Scoring Note:** Ranked #4 overall, not #3, because: competition from established brands (The Illest, Tokyo Drips, official HKS/Nismo merch) is stronger than the Harley bagger space; younger demographic has lower spend ceiling; and the JDM community while huge is geographically dispersed (harder to reach via events).
+
+---
+
+## DEEP DIVE #5 — EXOTIC CAR CULTURE (Ferrari, Lamborghini, McLaren)
+### Opportunity Score: 32/50
+
+### The Aspirational Market Problem
+
+Exotic car culture is built on a two-tier structure: **actual owners** (ultra-wealthy, median $500K/year income, often $1M+ net worth) and a **massive aspirational fan base** who will never own a Ferrari but deeply identify with the brand. The hat market serves almost exclusively the second group. This creates a specific challenge and a specific opportunity.
+
+**The Challenge:** Ferrari, Lamborghini, and McLaren are legally aggressive about brand protection. Their official stores sell licensed hats. Any hat using the Prancing Horse, Raging Bull, or McLaren logo without a license is IP infringement. This chills the indie Etsy market significantly.
+
+**The Opportunity:** The *aesthetic* of exotic car culture — Italian racing red, raw carbon fiber, the Monza banking, Le Mans pit lanes, vintage Grand Prix posters, Formula 1 timing screens, the sound spectrum of a V12 — can all be evoked WITHOUT infringing on logos. The best-selling Etsy hats in this space are already doing this: "Monza Drivers Club Corduroy Hat," "Monaco Grand Prix 1992 Dad Hat," "Grand Prix Italy Hat."
+
+**Key Data Points:**
+- 40% of new Ferrari clients in 2025 are under 40 — brand is skewing younger
+- 81% of new Ferraris in 2024 sold to existing owners — extraordinarily loyal buyer
+- Lamborghini's average new buyer owns **3 supercars** — these people spend money constantly
+- Official Ferrari Store sells men's hat collection with cavallino logo — premium pricing, limited creativity
+- Fanatics carries Scuderia Ferrari F1 hats — event-specific drops (Miami GP) sell out
+
+**Demographics of the Hat Buyer (Aspirational Fan, Not Owner):**
+- Age: **16–45** (extremely wide range — teens who play Gran Turismo to 40-year-olds who watch F1)
+- The **Formula 1 drive to survive effect** (Netflix, 2019–present) created millions of new exotic car fans who watch races and buy lifestyle merch without owning anything near a supercar
+- Income: Mixed — the wide appeal means $25–$55 is the right price band for the hat buyer (not the actual car owner)
+
+**Psychographics:**
+- Identity = Aspiration, precision engineering worship, Italian/European culture appreciation, elite performance association
+- Ferrari fans want to wear the brand as a signal of taste and aspiration, NOT as a sports team fan would wear a jersey
+- Lamborghini fans lean more into **attention and boldness** — louder design, brighter colors
+- McLaren fans are the most technical — Formula 1 heritage, precision over flash
+
+**Hat Styles They Wear:**
+- Structured snapback (Ferrari/F1 team colorways — red, yellow, black)
+- Dad hat (lifestyle, casual)
+- Bucket hat — growing in this community via F1 paddock fashion influence
+- Beanie (motorsport winter season)
+
+**Price Points:** $35–$65. This community will pay for quality. The official Ferrari Store hats are $80–$150. Gap exists at $45–$65 for quality indie brands.
+
+**Current Competition:**
+
+| Competitor | Product | Notes |
+|---|---|---|
+| Official Ferrari Store | Licensed caps with cavallino | $80–$150, high quality, logo-dependent |
+| Fanatics / F1 US Store | Scuderia Ferrari New Era caps, event drops | Licensed, limited creative range |
+| Etsy "Monza / Monaco" sellers | Vintage-aesthetic motorsport hats | Best white space players; not brand-named |
+| Redbubble | Ferrari fan art merch | Print-on-demand; IP-risk; low quality |
+| Driver Apparel / ExoticCarMerch | Supercar lifestyle shirts/hats | Existing players but thin hat catalog |
+
+**White Space — Critical Gap:**
+
+The winning move is **vintage Grand Prix aesthetic WITHOUT brand logos:**
+- References to specific circuits: Monza, Monaco, Spa, Suzuka, Silverstone
+- Historical race names: "Targa Florio," "Mille Miglia," "Le Mans 24h"
+- Racing driver numbers (public domain) — Senna's #12, Lauda's #1, Schumacher's #3 era
+- Abstract horsepower/aerodynamics graphics (NACA ducts, wing profiles, brake disc cross-sections)
+- Italian/German cultural pride tied to the car culture: Maranello, Stuttgart, Sant'Agata Bolognese
+
+**Best Design Concepts for Exotic Car Hats:**
+1. **"Monza 1967"** — Vintage race year typography on a corduroy dad hat in Italian racing red with cream/ivory text. No logos. Pure circuit heritage. Evokes Ferrari without infringing.
+2. **"La Scuderia"** — Italian phrase meaning "The Stable/Racing Team." Embroidered in elegant serif font on a cream Richardson 112. Cultural reference, not brand reference.
+3. **"Sant'Agata Bolognese"** — The town in Italy where Lamborghini is made. Place-name hat for connoisseurs. Black on black tonal for maximum discretion. Only insiders know it. Ultimate insider signal.
+4. **"Paddock Pass"** — F1 paddock-culture aesthetic hat. Technical sans-serif font, sponsor-badge design language, corporate racing aesthetic applied to lifestyle hat. Works for anyone who watches Formula 1.
+5. **"Carbon Fiber Dad Hat"** — Actual carbon fiber weave patterned fabric or embroidery on the brim. Structural material = aesthetic material. Novel tactile element commands premium price.
+
+**The F1 × Exotic Car Crossover:** Formula 1's massive Netflix-driven growth (Drive to Survive) has created millions of new fans who now identify with Scuderia Ferrari or McLaren Racing specifically. These fans buy hats. The official F1 store is premium-priced. Indie brands making F1-adjacent, team-adjacent lifestyle hats without infringing on logos are getting organic traction.
+
+**Sales Channels:** Own Shopify/store (premium presentation matters enormously for this buyer), Etsy for discovery, car shows and track days, Instagram Shopping
+
+**Seasonality:** F1 calendar drives demand (March–November race season). Miami GP, Monaco GP, Las Vegas GP are peak US fan moments. Between-season buying drops significantly.
+
+**Scoring Note:** Ranked #5 overall because of the **licensing trap** — you can't use the most powerful brand assets legally, and the community's primary association is with those exact logos. Indie brands must build around the culture, not the brand, which limits ceiling. However, the aspirational fan base is enormous (F1's US viewership grew 40% from 2021–2024) and underserved at the $40–$65 hat price point.
+
+---
+
+## DEEP DIVE #6 — MotoGP / WSBK RACING
+### Opportunity Score: 30/50
+
+### The Passionate but Compact Niche
+
+MotoGP is the premier world championship for motorcycle racing. The WSBK (World Superbike Championship) is its production-bike sibling. Both have passionate, global fan bases — but the US audience is far smaller than Formula 1 or NASCAR, making the addressable hat market in North America significantly constrained.
+
+**Market Size:**
+- Global MotoGP market: **$2.2B in 2024**, growing at 8% CAGR
+- Broadcast in 150+ countries, **1.5 billion viewer engagements annually** globally
+- Motorcycle racing apparel market: **$2.12B in 2024**, projected $2.73B by 2028
+- Motorsports apparel licensing revenue: **28% growth in 2024**, driven by team/lifestyle collabs
+
+**The Core Problem for US Indie Brands:**
+MotoGP's US fan base, while passionate, is a fraction of its European and Southeast Asian audience. The sport is not broadcast prominently on US free television. Fans who ARE into it tend to be hardcore — they buy from official channels (store.motogp.com, GPBox, Superbikeapparel.com). The official MotoGP Store sells hats at $17–$50 with deep catalog coverage (VR46, Ducati Lenovo, Repsol Honda, Aprilia Racing).
+
+**Key Rider-Driven Merch Power:**
+- **Valentino Rossi (#46)** — the greatest MotoGP driver of all time, retired but with cult-level following. VR46 brand has its own eBay store with dedicated fans still buying years after retirement. Hats, jackets, lifestyle merch continue to sell.
+- **Marc Marquez** — 8-time World Champion, now at Ducati. His merch moves at official level.
+- **Francesco "Pecco" Bagnaia** — 2024 champion (Ducati), growing following but not at Rossi level yet
+- **Jorge Martin** — 2025 champion, building Aprilia-based fan following
+
+**Psychographics:**
+- MotoGP/WSBK fans are among the most technically knowledgeable sports fans of any niche
+- Strong European cultural identity (Italian, Spanish, Australian) overlaps with fan demographics
+- They revere **precision, risk, machine performance, and rider bravery** above all else
+- Community is multi-lingual and globally distributed — harder to reach with US-centric campaigns
+
+**Hat Styles They Wear:**
+- Richardson 112 / New Era snapback with team colorways (Repsol orange, Ducati red, Aprilia black/red)
+- Bucket hat (growing — VR46 Racing bucket hat is a bestseller on the official store)
+- Flat-bill snapback for younger fans
+
+**Price Points:**
+- Official store: $17–$50 (discounted from $30–$80 with codes)
+- Fan-made: $25–$45
+- Premium indie: $45–$65 if design justifies it
+
+**Competition Analysis:**
+
+| Player | Offering | Weakness |
+|---|---|---|
+| Official MotoGP Store | Full catalog — teams, riders, events | Generic designs, discount-heavy |
+| GPBox | Hats + memorabilia | Mostly official merch reseller |
+| VR46 eBay Store | Rossi-specific merch | Mostly licensed, not indie |
+| Superbikeapparel.com | Racing team hats | Limited indie design creativity |
+| Etsy sellers | Custom MotoGP-inspired hats | Low volume, low review counts |
+
+**White Space in MotoGP Hats:**
+- **Circuit-specific designs** without rider/team logos: Mugello, Phillip Island, Valencia — the circuits themselves have iconic visual identities that are *not* trademarked
+- **Tribute designs for retired legends**: Rossi's sun-and-moon moon and stars (#46) motif is his brand, but general tribute hats ("The Doctor" era typography) exist in a gray zone that Etsy tolerates
+- **Combined MotoGP + Lifestyle crossover**: Nobody has made a hat that says "I watch MotoGP and I'm also a style-conscious person" — the official merch feels like it's from a sporting goods store, not a lifestyle brand
+
+**Best Design Concepts:**
+1. **"Mugello"** — Italian circuit name on a vintage-style dad hat. No logos, pure motorsport geography. Fans know it immediately.
+2. **"The Doctor"** — VR46's nickname ("Il Dottore") in italicized vintage script. Sun/moon motif. Tribute without IP risk (personality right issues exist but are rarely litigated for hats).
+3. **"Valencia Last Lap"** — Abstract embroidery of a racing circuit layout (public domain track map of Valencia) on a black structured snapback. For the true insider.
+4. **"Repsol Orange"** — A hat in the exact Repsol Honda orange with minimal "46" or "HRC" adjacent typography. Colorway IS the message.
+
+**Sales Channels:**
+- MotoGP US race events (Laguna Seca / WeatherTech Raceway) — captive audience
+- Etsy for organic discovery (volume low but buyer intent very high)
+- Online community: Reddit (r/motogp), MotoGP fan Facebook groups, Twitter/X communities
+
+**Seasonality:** Heavily tied to race calendar (March–November). Significant off-season drop in demand. The summer mid-season (June–August) coincides with European rounds — Mugello (Italy), Assen (Netherlands), Silverstone (UK) — peak engagement moments.
+
+**Verdict:** MotoGP hats are a viable supplemental niche, not a primary play for a US indie brand. The community is passionate and will spend, but the addressable US audience is small enough that volume is limited. Best approach: **include 1–2 MotoGP circuit/culture designs** in a broader motorsport hat line rather than building a dedicated MotoGP brand.
+
+---
+
+## DEEP DIVE #7 — AMERICAN MUSCLE (Mustang, Camaro, Dodge Charger/Challenger)
+### Opportunity Score: 34/50
+
+### The Sleeping Giant
+
+American muscle car culture is one of the most deeply rooted automotive communities in the United States — but it has a merchandise problem: it is dominated by **official licensed products** (Ford-licensed Mustang gear, Dodge-licensed Mopar gear) that are sold through auto parts stores and NASCAR-adjacent merchandise channels. The indie apparel space around American muscle is surprisingly thin given the community size.
+
+**Context: The End of an Era Creates a Cultural Moment**
+The Chevrolet Camaro was **discontinued in 2024** (final year of production). The Dodge Challenger and Charger classic V8 models ended production in **2023**. This is an enormous cultural moment — the last muscle cars are gone, survivors become treasures, and **nostalgia merchandise demand will spike in the 2024–2028 window** as owners memorialize their machines.
+
+**Market Reality:**
+- AmericanMuscle.com is the dominant Ford Mustang parts/apparel site — huge catalog but corporate feel
+- Goodspeed Company serves the hot rod and classic car aesthetic — hats, shirts, quality execution
+- Aggressive Thread serves Camaro, Charger, Mustang with horsepower-themed apparel
+- **None of these brands are building lifestyle hats with cultural depth** — they're all product-first, not story-first
+
+**Psychographics:**
+- American muscle fans identify with **patriotism, horsepower, individuality, American manufacturing, and defiance**
+- The Camaro/Challenger community carries a specific grief right now — **their cars were killed** — and nostalgia merchandise is a proven emotional purchase for this situation (see: any discontinued product community)
+- Dodge Mopar culture is extraordinarily tribal — "Mopar or No Car" is a genuine life philosophy for these buyers
+- Mustang culture is the most mainstream and crosses into women buyers more than any other car niche (Mustang Mach-E and classic Mustang together)
+
+**Hat Styles They Wear:**
+- Richardson 112 trucker (dominant — this community is the Richardson 112's home)
+- Structured snapback
+- Low-profile dad hat (Mustang/muscle crossover with classic car show aesthetic)
+
+**Price Points:** $35–$65. This buyer knows quality and will pay for it. They spend thousands on car parts — a $50 hat is a trivial expense if the design speaks to them.
+
+**White Space — The Goodbye Moment:**
+1. **"Last of the V8s"** — Direct reference to the end of the Camaro and Challenger production run. Embroidered on a Richardson 112 in Camaro SS yellow or Dodge Hellcat orange. Collector item energy. "2023 — LAST OF THE BREED."
+2. **"Mopar or No Car"** — This phrase exists on merchandise but not yet as a premium embroidered hat. The Mopar community is intensely loyal. This is a hat that gets worn every weekend at shows.
+3. **"Horsepower Nation"** — Patriotic muscle car aesthetic without specific model references. American flag + engine supercharger silhouette. Broad enough to serve Mustang, Camaro, and Dodge fans simultaneously.
+4. **"Block Letter Era"** — 70s era muscle car typography aesthetic on a retro snapback. The visual language of a 1970 Chevelle SS or 1969 Camaro Z/28 nameplate, translated to headwear.
+5. **"SS / SRT / GT"** — Build a micro-collection around the performance sub-model designations that are not trademarked as visual logos (the words themselves are too generic to protect strongly). For each car's most passionate owner group.
+
+**Event Triggers:**
+- **Woodward Dream Cruise** (August, Detroit) — largest single-day classic car event in the world. 1.5 million spectators.
+- **Carlisle Events** (Spring/Summer, Pennsylvania) — Ford Nationals, GM Nationals, Chrysler Nationals — each drawing tens of thousands
+- **Camaro Farewell/Final Edition events** (2024 and running) — dealers hosted special events; emotional buying moment
+- **Dodge Last Call events** (2023–2024) — final Challenger/Charger runs created massive community response
+
+**Scoring Note:** Ranked #6 overall. Large community but heavily served by licensed/official merchandise and dominated by large auto-industry adjacent brands. The indie opportunity exists but requires competing in a more cluttered space than Puerto Rico or Corridos. The **Camaro/Challenger farewell nostalgia window (2024–2027)** is the most compelling short-term opportunity.
+
+---
+
+## DEEP DIVE #8 — EURO CAR CULTURE (Porsche, BMW M, Mercedes AMG)
+### Opportunity Score: 31/50
+
+### The Premium Lifestyle Buyer
+
+European performance car culture sits at the intersection of **prestige, engineering worship, and lifestyle identity.** Porsche, BMW M, and Mercedes-AMG each have dedicated fan communities with strong tribal identity and genuine spend willingness. The difference from exotics: these cars are attainable — a used E46 M3 starts at $15K, an older 911 at $30K — meaning the community has actual owners at scale, not just aspirational fans.
+
+**Porsche** is the dominant lifestyle brand within this trio — Porsche Design extends the brand into watches, eyewear, and apparel. The **Porsche Owners Club** (PCA) has 140,000+ members in the US, making it one of the largest car clubs in the world. BMW M and Mercedes-AMG have smaller but equally passionate communities.
+
+**Psychographics:**
+- Identity = Precision engineering appreciation, European culture, track day competence, understated wealth
+- Porsche buyers are engineers and entrepreneurs — they respect craft and execution
+- BMW M fans lean more into driving dynamics and "Ultimate Driving Machine" identity
+- AMG fans are the boldest and most status-conscious within the Euro segment
+
+**Hat Designs That Win:**
+- "PCA" adjacent — Porsche Club-adjacent designs without using the Porsche logo (Stuttgart shield is trademarked)
+- "Nürburgring Nordschleife" — the legendary German race track. Place names aren't trademarked. This is a signal hat for anyone who knows what it means.
+- "Stuttgart / München / Affalterbach" — hometown names of Porsche, BMW, and AMG respectively
+- "Ring Taxi" — reference to the Nürburgring 'ring taxi' experience that track enthusiasts obsess over
+
+**Price Points:** $45–$75. This community spends freely on quality. They'll pay $600 for a track day — a $60 hat is nothing.
+
+**Event Triggers:** Porsche Rennsport Reunion (largest Porsche event in North America, held at Laguna Seca every 2–3 years — next one 2025), Cars & Coffee events, PCA Club Races, Monterey Car Week (August)
+
+**Scoring Note:** Ranked #7 overall because of strong competition from official Porsche/BMW/AMG merch, plus the PCA/BMWCCA club ecosystem already serves this community. Indie opportunity exists but requires premium brand positioning to compete credibly.
+
+---
+
+## COMPLETE REVISED NICHE SCORECARD
+
+| Rank | Niche | Demand | Competition Gap | Community Loyalty | Spend Willingness | Viral Potential | **TOTAL** |
+|---|---|---|---|---|---|---|---|
+| 🥇 1 | Puerto Rico / Boricua Pride | 9 | 8 | 10 | 7 | 9 | **43** |
+| 🥈 2 | Harley-Davidson / Custom Bagger | 7 | 8 | 10 | 9 | 6 | **40** |
+| 🥉 3 | Mexico / Corridos Tumbados | 9 | 7 | 8 | 6 | 9 | **39** |
+| 4 | King of the Baggers *(Dark Horse)* | 5 | 10 | 8 | 8 | 7 | **38** |
+| 5 | JDM Import Culture | 8 | 6 | 7 | 6 | 8 | **35** |
+| 6 | American Muscle (Camaro/Dodge) | 7 | 5 | 8 | 7 | 5 | **32** |
+| 7 | Exotic Cars (Ferrari/Lambo/McLaren) | 6 | 5 | 6 | 9 | 6 | **32** |
+| 8 | Euro Cars (Porsche/BMW/AMG) | 5 | 5 | 7 | 9 | 5 | **31** |
+| 9 | MotoGP / WSBK Racing | 5 | 7 | 6 | 7 | 5 | **30** |
+| 10 | Lowrider / Chicano Culture | 7 | 8 | 9 | 6 | 7 | **37** |
+| 11 | Isle of Man TT | 4 | 9 | 8 | 6 | 4 | **31** |
+| 12 | Jet Ski / PWC Culture | 4 | 9 | 5 | 6 | 4 | **28** |
+
+---
+
 ## DARK HORSE NICHE: KING OF THE BAGGERS / BAGGER RACING
 
 **Why This Is the Dark Horse:**
